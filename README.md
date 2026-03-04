@@ -9,8 +9,8 @@
 
 ## Approach 2: The Mega Base Class (Using Boolean Flags)
 
-* **How it works:** You build one massive abstract `Sandwich` base class that holds a true/false boolean variable for every single topping available on the menu (like `hasRanch` or `hasBlueCheese`). The child classes figure out the final cost by calling the parent's `getPrice()` method to tally up all the requested toppings.
-* **The Catch:** It is incredibly rigid. Every time a price changes or a topping is added/removed, you are forced to dig into and modify the core base class. Additionally, simple true/false flags make handling custom orders like "double meat" or "extra mayo" practically impossible.
+* **How it works:** You build one massive abstract `Sandwich` base class that holds a boolean variable for every single topping available on the menu (like `hasRanch` or `hasBlueCheese`). The child classes figure out the final cost by calling the parent's `getPrice()` method to tally up all the requested toppings.
+* **The Catch:** It is incredibly rigid. Every time a price changes or a topping is added/removed, you are forced to dig into and modify the core base class. Additionally, simple  boolean flags make handling custom orders like "double meat" or "extra mayo" practically impossible.
 
 ---
 
